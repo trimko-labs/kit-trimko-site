@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Remise en état de parc informatique Windows en Île-de-France. Deux heures d'intervention par poste, sans réinstallation, rapport chiffré avant et après. À partir de 129 EUR HT par poste.">
+    <meta name="keywords" content="remise en état parc informatique, optimisation poste de travail entreprise, nettoyage PC professionnel, maintenance informatique TPE, prestataire informatique Val-de-Marne">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Trimko">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Remise en état de parc Windows sans remplacer les machines - Trimko">
+    <meta property="og:description" content="Deux heures d'intervention par poste, sans réinstallation, sans toucher aux fichiers ni aux accès. Rapport chiffré avant et après. À partir de 129 EUR HT par poste.">
+    <meta property="og:url" content="https://kit.trimko.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Trimko">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:image" content="https://kit.trimko.com/img/og-cover.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Remettez votre parc Windows à neuf sans le remplacer">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Remise en état de parc Windows sans remplacer les machines">
+    <meta name="twitter:description" content="Deux heures d'intervention par poste, rapport chiffré avant et après. À partir de 129 EUR HT par poste.">
+    <meta name="twitter:image" content="https://kit.trimko.com/img/og-cover.png">
+
+    <link rel="canonical" href="https://kit.trimko.com/">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <title>Remise en état de parc Windows - Trimko - Île-de-France</title>
+
+    <!-- Applique le thème sauvegardé avant le rendu pour éviter le flash -->
+    <script>
+        (function () {
+            var t = localStorage.getItem('prk-theme') || 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Remise en état de parc informatique Windows",
+      "provider": {
+        "@type": "Organization",
+        "name": "Trimko",
+        "url": "https://trimko.com",
+        "telephone": "+33650530360"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Île-de-France"
+      },
+      "description": "Remise en état de postes Windows en entreprise, sans réinstallation du système et sans modification des fichiers ni des accès des collaborateurs. Rapport chiffré avant et après pour chaque machine.",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "EUR",
+        "price": "129",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "129",
+          "priceCurrency": "EUR",
+          "unitText": "poste",
+          "valueAddedTaxIncluded": false
+        }
+      }
+    }
+    </script>
+</head>
+<body>
+
+<!-- ========================================
+     Header
+======================================== -->
+<header class="header" id="site-header">
+    <nav class="nav container" aria-label="Navigation principale">
+        <a href="/" class="nav__logo" aria-label="Trimko - Accueil">
+            <img src="img/logo-trimko.webp" alt="Trimko" class="nav__logo-img nav__logo-img--light" width="400" height="94" loading="eager" fetchpriority="high">
+            <img src="img/logo-trimko-dark.webp" alt="Trimko" class="nav__logo-img nav__logo-img--dark" width="400" height="94" loading="eager" fetchpriority="high">
+            <span class="nav__logo-sep" aria-hidden="true"></span>
+            <span class="nav__logo-text">Remise en état de parc</span>
+        </a>
+
+        <ul class="nav__links" role="list">
+            <li><a href="#calcul" class="nav__link">Coûts</a></li>
+            <li><a href="#deroule" class="nav__link">Intervention</a></li>
+            <li><a href="#formules" class="nav__link">Formules</a></li>
+            <li><a href="#outil" class="nav__link">Outil</a></li>
+            <li><a href="#faq" class="nav__link">FAQ</a></li>
+        </ul>
+
+        <div class="nav__actions">
+            <a href="tel:+33650530360" class="nav__phone" aria-label="Appeler le 06 50 53 03 60">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span class="nav__phone-text">06 50 53 03 60</span>
+            </a>
+
+            <button class="theme-toggle" data-theme-toggle aria-label="Changer de thème">
+                <!-- Soleil (mode dark actif -> clic passe en light) -->
+                <svg class="theme-toggle__icon theme-toggle__icon--sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                    <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                </svg>
+                <!-- Lune (mode light actif -> clic passe en dark) -->
+                <svg class="theme-toggle__icon theme-toggle__icon--moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                </svg>
+            </button>
+
+            <a href="devis.html" class="btn-header-cta">Devis gratuit</a>
+        </div>
+    </nav>
+</header>
+
+<main id="main-content">
+
+<!-- ========================================
+     Hero
+======================================== -->
+<section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__container">
+
+        <div class="hero__content">
+            <span class="hero__badge">
+                <span class="hero__badge-dot" aria-hidden="true"></span>
+                Intervention sur site - Île-de-France
+            </span>
+
+            <h1 class="hero__title" id="hero-title">
+                Remettez votre parc Windows à neuf<br>
+                <span class="hero__title-accent">sans remplacer les machines</span>
+            </h1>
+
+            <p class="hero__subtitle">
+                Deux heures d'intervention par poste, sans réinstaller Windows, sans toucher aux fichiers
+                ni aux accès de vos collaborateurs. Chaque machine repart avec un rapport
+                chiffré avant et après.
+            </p>
+
+            <div class="hero__cta">
+                <a href="devis.html" class="btn btn--primary btn--lg">
+                    Demander un devis gratuit
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+                <a href="tel:+33650530360" class="btn btn--outline btn--lg">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    06 50 53 03 60
+                </a>
+            </div>
+
+            <p class="hero__note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                À partir de 129 EUR HT par poste - dégressif au-delà de 10 postes
+            </p>
+        </div>
+
+        <div class="hero__visual">
+            <figure class="hero__figure">
+                <img src="img/gui-cockpit.png"
+                     alt="Écran de pilotage de l'intervention : liste des points de contrôle, mode simulation activé, journal d'exécution en direct"
+                     width="900" height="840" loading="eager" decoding="async" fetchpriority="high">
+                <figcaption>
+                    L'intervention se pilote point par point. Le mode simulation affiche
+                    tout ce qui sera fait avant que quoi que ce soit ne soit modifié.
+                </figcaption>
+            </figure>
+        </div>
+
+    </div>
+</section>
+
+<!-- ========================================
+     Bandeau de chiffres
+======================================== -->
+<section class="stat-band" aria-label="Chiffres clés de l'intervention">
+    <div class="container stat-band__grid">
+        <div class="stat">
+            <span class="stat__value">16</span>
+            <span class="stat__label">points de contrôle par poste</span>
+        </div>
+        <div class="stat">
+            <span class="stat__value">2 h</span>
+            <span class="stat__label">d'intervention par machine</span>
+        </div>
+        <div class="stat">
+            <span class="stat__value">3 à 4</span>
+            <span class="stat__label">postes traités par journée</span>
+        </div>
+        <div class="stat">
+            <span class="stat__value">500+</span>
+            <span class="stat__label">tests automatisés sur l'outil</span>
+        </div>
+    </div>
+</section>
+
+<!-- ========================================
+     Le calcul
+======================================== -->
+<section id="calcul" class="section section--alt" aria-labelledby="calcul-title">
+    <div class="container">
+        <header class="section__header">
+            <span class="section__eyebrow">Le calcul</span>
+            <h2 class="section__title" id="calcul-title">Trois options, une seule est raisonnable</h2>
+            <p class="section__subtitle">
+                Pour un poste de trois ans qui a ralenti, voici ce que coûte chaque décision.
+            </p>
+        </header>
+
+        <div class="compare-wrapper" role="region" aria-label="Comparaison du coût des trois options">
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Décision</th>
+                        <th scope="col">Coût par poste</th>
+                        <th scope="col">Immobilisation</th>
+                        <th scope="col">Ce que perd le collaborateur</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Décision">Remplacer la machine</td>
+                        <td data-label="Coût par poste">600 à 1 200 EUR</td>
+                        <td data-label="Immobilisation">Une demi-journée de reprise en main</td>
+                        <td data-label="Ce qu'il perd">Rien, mais le budget est parti</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Décision">Réinstaller Windows</td>
+                        <td data-label="Coût par poste">50 à 110 EUR de main-d'œuvre</td>
+                        <td data-label="Immobilisation">Une journée pleine</td>
+                        <td data-label="Ce qu'il perd">Ses accès, ses réglages, parfois ses données locales</td>
+                    </tr>
+                    <tr class="compare-table__row--highlight">
+                        <td data-label="Décision"><strong>Remise en état outillée</strong></td>
+                        <td data-label="Coût par poste"><strong>à partir de 129 EUR HT</strong></td>
+                        <td data-label="Immobilisation">De 2 h 20 à 3 h 40, poste utilisable une partie du temps</td>
+                        <td data-label="Ce qu'il perd">Rien</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <aside class="callout">
+            <h3 class="callout__title">Et le coût de ne rien faire</h3>
+            <p>
+                Cinq minutes perdues chaque jour par collaborateur, entre le démarrage et
+                les lenteurs, représentent dix-huit heures par an, soit un peu plus de deux
+                journées de travail. À 150 EUR la journée chargée, cela fait environ
+                <strong>350 EUR par an et par poste</strong>. Sur un parc de vingt machines,
+                l'inaction coûte <strong>7 000 EUR par an</strong>. Une intervention est
+                amortie en cinq mois.
+            </p>
+            <p class="callout__note">
+                Hypothèses affichées volontairement pour que vous puissiez les remplacer par
+                les vôtres.
+            </p>
+        </aside>
+    </div>
+</section>
+
+<!-- ========================================
+     Déroulé
+======================================== -->
+<section id="deroule" class="section" aria-labelledby="deroule-title">
+    <div class="container">
+        <header class="section__header">
+            <span class="section__eyebrow">L'intervention</span>
+            <h2 class="section__title" id="deroule-title">Chaque poste suit la même séquence</h2>
+            <p class="section__subtitle">
+                C'est ce qui rend la durée prévisible et le résultat comparable d'une machine
+                à l'autre. Le poste reste utilisable pendant une partie de l'intervention.
+            </p>
+        </header>
+
+        <ol class="steps" role="list">
+            <li class="step">
+                <span class="step__num" aria-hidden="true">1</span>
+                <div class="step__body">
+                    <h3 class="step__title">Avant<span class="step__time">10 minutes</span></h3>
+                    <p class="step__text">Questions au collaborateur : abonnements en cours, applications réellement utilisées, données à sauvegarder.</p>
+                </div>
+            </li>
+            <li class="step">
+                <span class="step__num" aria-hidden="true">2</span>
+                <div class="step__body">
+                    <h3 class="step__title">Simulation<span class="step__time">5 minutes</span></h3>
+                    <p class="step__text">Passage complet en mode simulation : tout ce qui sera fait s'affiche, rien n'est modifié.</p>
+                </div>
+            </li>
+            <li class="step">
+                <span class="step__num" aria-hidden="true">3</span>
+                <div class="step__body">
+                    <h3 class="step__title">Sauvegarde<span class="step__time">10 à 30 minutes</span></h3>
+                    <p class="step__text">Point de restauration système, puis copie des données si vous la demandez.</p>
+                </div>
+            </li>
+            <li class="step">
+                <span class="step__num" aria-hidden="true">4</span>
+                <div class="step__body">
+                    <h3 class="step__title">Intervention<span class="step__time">1 h 30 à 2 h 30</span></h3>
+                    <p class="step__text">Exécution des seize points de contrôle, journal affiché en direct.</p>
+                </div>
+            </li>
+            <li class="step">
+                <span class="step__num" aria-hidden="true">5</span>
+                <div class="step__body">
+                    <h3 class="step__title">Vérification<span class="step__time">15 minutes</span></h3>
+                    <p class="step__text">Contrôle des accès, redémarrage si nécessaire, édition du rapport.</p>
+                </div>
+            </li>
+            <li class="step">
+                <span class="step__num" aria-hidden="true">6</span>
+                <div class="step__body">
+                    <h3 class="step__title">Restitution<span class="step__time">10 minutes</span></h3>
+                    <p class="step__text">Remise du rapport, de la note utilisateur et des identifiants administrateur.</p>
+                </div>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- ========================================
+     Livrables
+======================================== -->
+<section class="section section--alt" aria-labelledby="livrables-title">
+    <div class="container">
+        <header class="section__header">
+            <span class="section__eyebrow">Ce que vous récupérez</span>
+            <h2 class="section__title" id="livrables-title">Quatre documents par machine</h2>
+            <p class="section__subtitle">
+                Une intervention sans trace écrite ne se vérifie pas et ne se compare pas.
+            </p>
+        </header>
+
+        <div class="trust-grid">
+
+            <article class="trust-card">
+                <div class="trust-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                </div>
+                <h3 class="trust-card__title">Le rapport d'intervention</h3>
+                <p class="trust-card__text">Aux formats HTML et texte, avec les mesures avant et après : espace disque récupéré, nombre de programmes au démarrage, applications retirées et installées, temps de démarrage.</p>
+            </article>
+
+            <article class="trust-card">
+                <div class="trust-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </div>
+                <h3 class="trust-card__title">La note utilisateur</h3>
+                <p class="trust-card__text">En langage clair, destinée au collaborateur, expliquant ce qui a changé sur son poste et où retrouver ce qui a bougé.</p>
+            </article>
+
+            <article class="trust-card">
+                <div class="trust-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </div>
+                <h3 class="trust-card__title">La fiche machine confidentielle</h3>
+                <p class="trust-card__text">Les identifiants du compte administrateur créé, remis en main propre au responsable que vous désignez. Ce document n'existe qu'en un seul exemplaire.</p>
+            </article>
+
+            <article class="trust-card">
+                <div class="trust-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polyline points="12 6 12 12 16 14"/><circle cx="12" cy="12" r="10"/></svg>
+                </div>
+                <h3 class="trust-card__title">Le journal complet</h3>
+                <p class="trust-card__text">Horodaté, conservé pour traçabilité. Chaque action est datée et rattachée au point de contrôle qui l'a déclenchée.</p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- ========================================
+     Garanties
+======================================== -->
+<section id="garanties" class="section" aria-labelledby="garanties-title">
+    <div class="container">
+        <header class="section__header">
+            <span class="section__eyebrow">Sécurité et réversibilité</span>
+            <h2 class="section__title" id="garanties-title">Le risque de perte, traité en amont</h2>
+            <p class="section__subtitle">
+                C'est le point le plus sensible d'une intervention sur un poste en service.
+                L'outil a été construit autour de cette contrainte.
+            </p>
+        </header>
+
+        <ul class="guarantee-list" role="list">
+            <li class="guarantee">
+                <span class="guarantee__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <div>
+                    <h3 class="guarantee__title">Vos documents restent en place</h3>
+                    <p class="guarantee__text">Vos documents, vos photos et vos dossiers de travail ne sont ni effacés ni déplacés. Le nettoyage vise les fichiers temporaires, les caches, les restes d'anciennes installations et le contenu de la corbeille.</p>
+                </div>
+            </li>
+            <li class="guarantee">
+                <span class="guarantee__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <div>
+                    <h3 class="guarantee__title">Retour arrière possible</h3>
+                    <p class="guarantee__text">Un point de restauration système est créé avant toute modification.</p>
+                </div>
+            </li>
+            <li class="guarantee">
+                <span class="guarantee__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <div>
+                    <h3 class="guarantee__title">Annulation ciblée</h3>
+                    <p class="guarantee__text">Les modifications réversibles sont journalisées et annulables en une opération.</p>
+                </div>
+            </li>
+            <li class="guarantee">
+                <span class="guarantee__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <div>
+                    <h3 class="guarantee__title">Prévisualisation systématique</h3>
+                    <p class="guarantee__text">Le mode simulation est disponible sur tous les points de contrôle.</p>
+                </div>
+            </li>
+            <li class="guarantee">
+                <span class="guarantee__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <div>
+                    <h3 class="guarantee__title">Anti-verrouillage</h3>
+                    <p class="guarantee__text">Un contrôle automatique garantit qu'un accès administrateur reste toujours disponible.</p>
+                </div>
+            </li>
+            <li class="guarantee">
+                <span class="guarantee__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <div>
+                    <h3 class="guarantee__title">Matériel préservé</h3>
+                    <p class="guarantee__text">Le type de disque est détecté : aucune défragmentation n'est lancée sur un SSD.</p>
+                </div>
+            </li>
+            <li class="guarantee">
+                <span class="guarantee__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <div>
+                    <h3 class="guarantee__title">Qualité logicielle</h3>
+                    <p class="guarantee__text">Plus de 500 tests automatisés sont exécutés à chaque modification de l'outil.</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- ========================================
+     Formules
+======================================== -->
+<section id="formules" class="section section--alt" aria-labelledby="formules-title">
+    <div class="container">
+        <header class="section__header">
+            <span class="section__eyebrow">Formules</span>
+            <h2 class="section__title" id="formules-title">Trois formes d'engagement</h2>
+            <p class="section__subtitle">
+                Selon la taille du parc et la présence ou non d'un référent informatique interne.
+                Le chiffrage est établi après un premier échange, sur la base du nombre de postes,
+                de leur état et du lieu d'intervention.
+            </p>
+        </header>
+
+        <div class="offer-grid">
+
+            <article class="offer-card">
+                <h3 class="offer-card__name">Intervention ponctuelle</h3>
+                <p class="offer-card__price">
+                    <span class="offer-card__from">à partir de</span>
+                    <span class="offer-card__amount">129 EUR</span>
+                    <span class="offer-card__unit">HT par poste</span>
+                </p>
+                <p class="offer-card__for">Pour un parc jamais repris, ou quelques postes problématiques.</p>
+                <ul class="offer-card__list" role="list">
+                    <li>Remise en état des postes désignés</li>
+                    <li>Rapport chiffré par machine</li>
+                    <li>Garantie de bon fonctionnement</li>
+                    <li>Tarif dégressif au-delà de 10 postes</li>
+                </ul>
+                <a href="devis.html" class="btn btn--primary offer-card__cta">Demander un devis</a>
+            </article>
+
+            <article class="offer-card offer-card--featured">
+                <span class="offer-card__tag">Le plus courant</span>
+                <h3 class="offer-card__name">Parc et suivi annuel</h3>
+                <p class="offer-card__price">
+                    <span class="offer-card__from">sur devis</span>
+                    <span class="offer-card__amount">Parc complet</span>
+                    <span class="offer-card__unit">puis passage annuel</span>
+                </p>
+                <p class="offer-card__for">Pour une structure sans service informatique dédié.</p>
+                <ul class="offer-card__list" role="list">
+                    <li>Intervention initiale sur l'ensemble du parc</li>
+                    <li>Passage annuel de maintien en condition</li>
+                    <li>Assistance à distance entre deux passages</li>
+                    <li>Inventaire du parc tenu à jour</li>
+                </ul>
+                <a href="devis.html" class="btn btn--primary offer-card__cta">Demander un devis</a>
+            </article>
+
+            <article class="offer-card">
+                <h3 class="offer-card__name">Transfert de compétence</h3>
+                <p class="offer-card__price">
+                    <span class="offer-card__from">sur devis</span>
+                    <span class="offer-card__amount">Formation</span>
+                    <span class="offer-card__unit">et configuration</span>
+                </p>
+                <p class="offer-card__for">Pour une structure disposant déjà d'un référent technique.</p>
+                <ul class="offer-card__list" role="list">
+                    <li>Formation d'un référent interne à l'outil</li>
+                    <li>Configuration adaptée à votre parc</li>
+                    <li>Support et mises à jour</li>
+                    <li>L'outil reste gratuit et open-source</li>
+                </ul>
+                <a href="devis.html" class="btn btn--primary offer-card__cta">Demander un devis</a>
+            </article>
+
+        </div>
+
+        <p class="offer-note">
+            Un diagnostic de parc peut être réalisé en amont pour objectiver le besoin poste par poste.
+            Il est gratuit et sans engagement.
+        </p>
+    </div>
+</section>
+
+<!-- ========================================
+     Postes administrés
+======================================== -->
+<section class="section" aria-labelledby="domaine-title">
+    <div class="container">
+        <div class="callout callout--wide">
+            <h2 class="callout__title" id="domaine-title">Vos postes sont gérés par un prestataire ou joints à un domaine ?</h2>
+            <p>
+                Sur un poste intégré à un domaine ou administré à distance, certaines
+                configurations imposées sont légitimes et ne doivent pas être retirées.
+                Dans ce cas, l'intervention est réduite à un périmètre convenu au préalable
+                avec votre responsable informatique : diagnostic, nettoyage, mises à jour
+                et optimisation du démarrage, sans toucher aux comptes ni aux stratégies
+                d'entreprise.
+            </p>
+            <p>
+                Ce point est vérifié machine par machine avant toute action. La remise en
+                état des postes est un chantier différent de la gestion du réseau et des
+                serveurs : elle se mène en parallèle et ne remplace personne.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ========================================
+     L'outil
+======================================== -->
+<section id="outil" class="section section--alt" aria-labelledby="outil-title">
+    <div class="container">
+        <header class="section__header">
+            <span class="section__eyebrow">L'outil derrière la prestation</span>
+            <h2 class="section__title" id="outil-title">PC-Refresh-Kit, gratuit et open-source</h2>
+            <p class="section__subtitle">
+                L'intervention s'appuie sur un outil développé et maintenu en interne, publié
+                sous licence libre. Vous pouvez lire son code, le télécharger, et vérifier
+                vous-même ce qu'il fait avant de nous laisser toucher à une machine.
+            </p>
+        </header>
+
+        <ul class="guarantee-list" role="list">
+            <li class="guarantee">
+                <span class="guarantee__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <div>
+                    <h3 class="guarantee__title">Code source lisible</h3>
+                    <p class="guarantee__text">PowerShell natif, aucun programme compilé dans l'archive, pas d'installeur. Chaque ligne est publique sur GitHub sous licence MIT.</p>
+                </div>
+            </li>
+            <li class="guarantee">
+                <span class="guarantee__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <div>
+                    <h3 class="guarantee__title">Aucune donnée ne sort de la machine</h3>
+                    <p class="guarantee__text">Les seules connexions sortantes sont un test de connexion, Windows Update, winget et la mise à jour de Microsoft Defender. Si l'antivirus Avast laisse des résidus, l'utilitaire de désinstallation de son éditeur est téléchargé puis lancé. Aucune télémétrie, aucun envoi de journal, aucun compte requis.</p>
+                </div>
+            </li>
+            <li class="guarantee">
+                <span class="guarantee__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <div>
+                    <h3 class="guarantee__title">Aucune dépendance à installer</h3>
+                    <p class="guarantee__text">PowerShell 5.1 est inclus dans Windows depuis 2017. Rien à installer, aucun paquet à télécharger.</p>
+                </div>
+            </li>
+            <li class="guarantee">
+                <span class="guarantee__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <div>
+                    <h3 class="guarantee__title">Utilisable par vos soins</h3>
+                    <p class="guarantee__text">Une interface graphique, aucune ligne de commande à taper. Le mode démonstration ouvre le cockpit en simulation, sans rien modifier.</p>
+                </div>
+            </li>
+        </ul>
+
+        <div class="tool-actions">
+            <a href="https://github.com/trimko-labs/PC-Refresh-Kit/releases/latest"
+               class="btn btn--outline" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Télécharger l'outil
+            </a>
+            <a href="https://github.com/trimko-labs/PC-Refresh-Kit"
+               class="btn btn--outline" target="_blank" rel="noopener noreferrer">
+                Lire le code
+            </a>
+        </div>
+        <p class="tool-note">
+            Gratuit, sans inscription et sans adresse électronique à laisser.
+        </p>
+        <!-- À mettre à jour à chaque version : le numéro, le nom du fichier (deux fois) et l'empreinte. -->
+        <div class="tool-check">
+            <p>Version 2.5.0, fichier <code>PC-Refresh-Kit-v2.5.0.zip</code>. Empreinte SHA-256 :</p>
+            <p><code>8FFDBE728BF385FF26F0100F20035A719B9A6523F244EFD2E8BEB970F91EF613</code></p>
+            <p>
+                Pour la contrôler avant de lancer l'outil, ouvrez PowerShell dans le dossier du
+                téléchargement et comparez la valeur affichée :
+            </p>
+            <p><code>Get-FileHash .\PC-Refresh-Kit-v2.5.0.zip -Algorithm SHA256</code></p>
+            <p>Si elle diffère, ne lancez pas l'outil et prévenez-nous.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ========================================
+     Questions
+======================================== -->
+<section id="faq" class="section" aria-labelledby="faq-title">
+    <div class="container">
+        <header class="section__header">
+            <span class="section__eyebrow">Questions fréquentes</span>
+            <h2 class="section__title" id="faq-title">Les questions qu'on nous pose</h2>
+            <p class="section__subtitle">
+                Les vraies objections méritent de vraies réponses.
+            </p>
+        </header>
+
+        <div class="faq-list" role="list">
+
+            <div class="faq-item" role="listitem">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-1-answer">
+                    Est-ce risqué sur des postes en service ?
+                    <span class="faq-question__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-1-answer" role="region">
+                    <div class="faq-answer__inner">
+                        <p>Vos documents ne sont ni effacés ni déplacés. Un point de restauration est créé avant chaque intervention et les modifications réversibles sont annulables en une opération.</p>
+                        <p>Le mode simulation permet de voir ce qui sera fait avant que ce soit fait, sur chacun des seize points de contrôle.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item" role="listitem">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-2-answer">
+                    Nous avons déjà un prestataire informatique.
+                    <span class="faq-question__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-2-answer" role="region">
+                    <div class="faq-answer__inner">
+                        <p>Il gère votre réseau, vos serveurs et vos pannes. La remise en état des postes est un chantier différent, qui se mène en parallèle et ne remplace personne.</p>
+                        <p>Le périmètre est convenu avec lui avant toute intervention.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item" role="listitem">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-3-answer">
+                    Nos postes sont gérés par une console d'administration.
+                    <span class="faq-question__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-3-answer" role="region">
+                    <div class="faq-answer__inner">
+                        <p>Dans ce cas le périmètre est réduit et convenu avec votre informatique : nettoyage, mises à jour, démarrage. Les comptes et les stratégies d'entreprise ne sont pas touchés.</p>
+                        <p>La vérification se fait machine par machine, avant d'agir.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item" role="listitem">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-4-answer">
+                    Combien de temps mes collaborateurs sont-ils immobilisés ?
+                    <span class="faq-question__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-4-answer" role="region">
+                    <div class="faq-answer__inner">
+                        <p>De 2 h 20 à 3 h 40 par poste, de l'entretien préalable à la remise du rapport, dont deux heures d'intervention en moyenne. La machine reste utilisable pendant une partie de ce temps.</p>
+                        <p>À titre de comparaison, une réinstallation complète immobilise le collaborateur une journée entière et lui fait perdre ses accès et ses réglages.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item" role="listitem">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-5-answer">
+                    Que deviennent les données pendant l'intervention ?
+                    <span class="faq-question__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-5-answer" role="region">
+                    <div class="faq-answer__inner">
+                        <p>Elles restent sur la machine. Vos documents, vos photos et vos dossiers de travail ne sont ni effacés ni déplacés, et rien n'est envoyé vers l'extérieur.</p>
+                        <p>Le nettoyage vise les fichiers temporaires, les caches, les restes d'anciennes installations et le contenu de la corbeille : pensez à y récupérer ce qui doit l'être.</p>
+                        <p>Une copie de sauvegarde sur disque externe peut être réalisée en amont si vous la demandez.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item" role="listitem">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-6-answer">
+                    Nous changeons les machines l'an prochain de toute façon.
+                    <span class="faq-question__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-6-answer" role="region">
+                    <div class="faq-answer__inner">
+                        <p>Raison de plus. L'intervention permet de tenir jusqu'au renouvellement, et le diagnostic dit lesquelles ne valent effectivement plus la peine d'être conservées.</p>
+                        <p>Vous remplacez alors ce qui doit l'être, pas le parc entier.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item" role="listitem">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-7-answer">
+                    Je suis un particulier, pas une entreprise.
+                    <span class="faq-question__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-7-answer" role="region">
+                    <div class="faq-answer__inner">
+                        <p>L'outil est gratuit et téléchargeable, vous pouvez l'utiliser vous-même : il est conçu pour être lancé sans connaissance technique, depuis une interface graphique.</p>
+                        <p>Pour une intervention à domicile, écrivez-nous, nous verrons ensemble ce qui est possible.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ========================================
+     Qui intervient
+======================================== -->
+<section id="apropos" class="section section--alt" aria-labelledby="apropos-title">
+    <div class="container">
+        <div class="about">
+            <div>
+                <span class="section__eyebrow">Qui intervient</span>
+                <h2 class="section__title" id="apropos-title">La personne qui écrit l'outil est celle qui vient</h2>
+                <p class="about__text">
+                    Trimko est la marque d'activité de Guillaume Beylouneh, ingénieur
+                    développeur indépendant, huit ans d'expérience en développement logiciel
+                    et en intégration de systèmes.
+                </p>
+                <p class="about__text">
+                    PC-Refresh-Kit est développé et maintenu en interne, publié sous licence
+                    libre et documenté publiquement. Vous ne recevez pas un technicien qui
+                    applique une procédure écrite par quelqu'un d'autre : vous recevez celui
+                    qui a écrit la procédure, et qui la corrige quand la réalité du terrain
+                    le demande.
+                </p>
+                <p class="about__text">
+                    Intervention sur site en Île-de-France, au départ du Val-de-Marne.
+                </p>
+                <p class="about__links">
+                    <a href="https://trimko.com" target="_blank" rel="noopener noreferrer">Voir les autres réalisations sur trimko.com</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================================
+     Appel à l'action final
+======================================== -->
+<section class="cta-band" aria-labelledby="cta-title">
+    <div class="container cta-band__inner">
+        <h2 class="cta-band__title" id="cta-title">Un diagnostic de parc, gratuit et sans engagement</h2>
+        <p class="cta-band__text">
+            Trente minutes, sur place ou en visioconférence, avec un poste représentatif de
+            votre parc. La démonstration se fait en mode simulation : rien n'est modifié sur
+            la machine pendant l'échange. Vous repartez avec un ordre de grandeur chiffré.
+        </p>
+        <div class="cta-band__actions">
+            <a href="devis.html" class="btn btn--primary btn--lg">Demander un devis gratuit</a>
+            <a href="tel:+33650530360" class="btn btn--outline btn--lg">06 50 53 03 60</a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- ========================================
+     Footer
+======================================== -->
+<footer class="footer" role="contentinfo">
+    <div class="container">
+        <div class="footer__grid">
+
+            <div class="footer__brand">
+                <a href="/" class="footer__logo" aria-label="Trimko - Accueil">
+                    <img src="img/logo-trimko.webp" alt="Trimko" class="nav__logo-img nav__logo-img--light" width="400" height="94" loading="lazy">
+                    <img src="img/logo-trimko-dark.webp" alt="Trimko" class="nav__logo-img nav__logo-img--dark" width="400" height="94" loading="lazy">
+                </a>
+                <p class="footer__tagline">
+                    Remise en état de parc informatique Windows en Île-de-France.
+                    Intervention outillée, tracée et réversible.
+                    <br>Un service <a href="https://trimko.com" target="_blank" rel="noopener noreferrer" style="color: var(--color-accent);">Trimko</a>.
+                </p>
+                <p class="footer__contact">
+                    <a href="tel:+33650530360">06 50 53 03 60</a>
+                </p>
+            </div>
+
+            <div>
+                <p class="footer__col-title">Prestation</p>
+                <ul class="footer__links" role="list">
+                    <li><a href="devis.html" class="footer__link">Demander un devis</a></li>
+                    <li><a href="#formules" class="footer__link">Formules</a></li>
+                    <li><a href="#deroule" class="footer__link">Déroulé d'une intervention</a></li>
+                    <li><a href="#faq" class="footer__link">Questions fréquentes</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <p class="footer__col-title">L'outil</p>
+                <ul class="footer__links" role="list">
+                    <li><a href="https://github.com/trimko-labs/PC-Refresh-Kit/releases/latest" class="footer__link" target="_blank" rel="noopener noreferrer">Télécharger</a></li>
+                    <li><a href="https://github.com/trimko-labs/PC-Refresh-Kit" class="footer__link" target="_blank" rel="noopener noreferrer">Code source</a></li>
+                    <li><a href="mentions-legales.html" class="footer__link">Mentions légales</a></li>
+                    <li><a href="politique-confidentialite.html" class="footer__link">Confidentialité</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer__bottom">
+            <p class="footer__copyright">
+                &copy; 2026 Trimko
+            </p>
+            <p class="footer__disclaimer">
+                Les prix indiqués sont hors taxes et donnés à titre indicatif. Tout engagement fait l'objet d'un devis écrit établi après échange. L'outil PC-Refresh-Kit est fourni tel quel, sans garantie ; une sauvegarde préalable est recommandée avant tout usage en autonomie.
+            </p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
